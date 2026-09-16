@@ -28,6 +28,8 @@ from typing import BinaryIO
 from urllib.parse import urlparse
 from uuid import UUID
 
+import utils.transport
+import utils.session
 BUZZ_PREFIX = "buzz"
 OLD_GLOBAL_CHANNEL = f"{BUZZ_PREFIX}:global"
 
